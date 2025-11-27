@@ -30,4 +30,3 @@ mecanum wheel moving project 1\gpio.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32
 mecanum wheel moving project 1\gpio.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h
 mecanum wheel moving project 1\gpio.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h
 mecanum wheel moving project 1\gpio.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h
-mecanum wheel moving project 1\gpio.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h

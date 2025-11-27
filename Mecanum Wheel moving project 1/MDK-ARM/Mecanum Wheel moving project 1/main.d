@@ -29,11 +29,10 @@ mecanum wheel moving project 1\main.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32
 mecanum wheel moving project 1\main.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h
 mecanum wheel moving project 1\main.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h
 mecanum wheel moving project 1\main.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h
-mecanum wheel moving project 1\main.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h
 mecanum wheel moving project 1\main.o: ../Core/Inc/can.h
-mecanum wheel moving project 1\main.o: ../Core/Inc/dma.h
-mecanum wheel moving project 1\main.o: ../Core/Inc/usart.h
 mecanum wheel moving project 1\main.o: ../Core/Inc/gpio.h
-mecanum wheel moving project 1\main.o: D:\useless\ARM\ARMCC\Bin\..\include\string.h
-mecanum wheel moving project 1\main.o: D:\useless\ARM\ARMCC\Bin\..\include\stdlib.h
-mecanum wheel moving project 1\main.o: D:\useless\ARM\ARMCC\Bin\..\include\math.h
+mecanum wheel moving project 1\main.o: ../Core/Inc/CToC.h
+mecanum wheel moving project 1\main.o: ../Core/Inc/M3508.h
+mecanum wheel moving project 1\main.o: ../Core/Inc/PID.h
+mecanum wheel moving project 1\main.o: ../Core/Inc/RefreeSystem.h
+mecanum wheel moving project 1\main.o: ../Core/Inc/Remote.h

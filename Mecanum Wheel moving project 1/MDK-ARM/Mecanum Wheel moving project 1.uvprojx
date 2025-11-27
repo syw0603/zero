@@ -410,16 +410,6 @@
               <FilePath>../Core/Src/can.c</FilePath>
             </File>
             <File>
-              <FileName>dma.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>../Core/Src/dma.c</FilePath>
-            </File>
-            <File>
-              <FileName>usart.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>../Core/Src/usart.c</FilePath>
-            </File>
-            <File>
               <FileName>stm32f4xx_it.c</FileName>
               <FileType>1</FileType>
               <FilePath>../Core/Src/stm32f4xx_it.c</FilePath>
@@ -428,6 +418,56 @@
               <FileName>stm32f4xx_hal_msp.c</FileName>
               <FileType>1</FileType>
               <FilePath>../Core/Src/stm32f4xx_hal_msp.c</FilePath>
+            </File>
+            <File>
+              <FileName>CToC.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Core\Src\CToC.c</FilePath>
+            </File>
+            <File>
+              <FileName>CToC.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>..\Core\Inc\CToC.h</FilePath>
+            </File>
+            <File>
+              <FileName>RefreeSystem.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Core\Src\RefreeSystem.c</FilePath>
+            </File>
+            <File>
+              <FileName>RefreeSystem.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>..\Core\Inc\RefreeSystem.h</FilePath>
+            </File>
+            <File>
+              <FileName>Remote.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Core\Src\Remote.c</FilePath>
+            </File>
+            <File>
+              <FileName>Remote.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>..\Core\Inc\Remote.h</FilePath>
+            </File>
+            <File>
+              <FileName>M3508.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Core\Src\M3508.c</FilePath>
+            </File>
+            <File>
+              <FileName>M3508.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>..\Core\Inc\M3508.h</FilePath>
+            </File>
+            <File>
+              <FileName>PID.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Core\Src\PID.c</FilePath>
+            </File>
+            <File>
+              <FileName>pid.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>..\Core\Inc\pid.h</FilePath>
             </File>
           </Files>
         </Group>
@@ -503,11 +543,6 @@
               <FileName>stm32f4xx_hal_exti.c</FileName>
               <FileType>1</FileType>
               <FilePath>../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c</FilePath>
-            </File>
-            <File>
-              <FileName>stm32f4xx_hal_uart.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c</FilePath>
             </File>
           </Files>
         </Group>
